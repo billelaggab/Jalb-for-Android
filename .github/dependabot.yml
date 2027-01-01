@@ -1,0 +1,7 @@
+# Add "pub" and "gradle" ecosystems once the Flutter project exists.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
